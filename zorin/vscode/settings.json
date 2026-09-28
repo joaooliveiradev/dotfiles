@@ -28,8 +28,7 @@
   "editor.guides.indentation": false,
   //top bar
   "window.titleBarStyle": "custom",
-  "window.title": " ${dirty}  ", // hides breadcrumb path at top of window
-  "window.commandCenter": false, // hides command center at the top of the window. Use cmd+shift+p instead
+  "window.title": " ${dirty}  ", // hides command center at the top of the window. Use cmd+shift+p instead
   "workbench.layoutControl.enabled": false, // hides those little squares on the top right of the window
   // minimap
   "editor.minimap.enabled": false,
@@ -92,7 +91,7 @@
   "gitlens.ai.vscode.model": "copilot:gpt-4.1",
   "diffEditor.ignoreTrimWhitespace": false,
   "workbench.sideBar.location": "right",
-  "claudeCode.preferredLocation": "panel",
+  "claudeCode.preferredLocation": "sidebar",
   "workbench.preferredHighContrastColorTheme": "Dark Modern",
   // ELIXIR
   "elixirLS.suggestSpecs": false,
@@ -116,5 +115,22 @@
    "html-eex": "html"
   },
   "emmet.triggerExpansionOnTab": true,
-  "workbench.colorTheme": "Elixir Dark"
+  "json.schemaDownload.trustedDomains": {
+    "https://schemastore.azurewebsites.net/": true,
+    "https://raw.githubusercontent.com/microsoft/vscode/": true,
+    "https://raw.githubusercontent.com/devcontainers/spec/": true,
+    "https://www.schemastore.org/": true,
+    "https://json.schemastore.org/": true,
+    "https://spec.openapis.org/": true,
+    "https://json-schema.org/": true,
+    "https://developer.microsoft.com/json-schemas/": true,
+    "https://biomejs.dev": true
+  },
+  "chat.titleBar.openInAgentsWindow.enabled": false,
+  "window.commandCenter": false,
+  "window.menuBarVisibility": "toggle",
+  "workbench.browser.showInTitleBar": true,
+  "claudeCode.hideOnboarding": true,
+  "claudeCode.focusView": false,
+  "workbench.colorTheme": "Dark+"
 }
